@@ -15,7 +15,7 @@ networkx==2.8.8
 oracledb==2.5.1
 pandas==2.2.3
 platformdirs==4.3.6
-pyarrow==24.0.0
+pyarrow==26.0.1
 psycopg2-binary==2.9.10
 pyodbc==5.2.0
 python-Levenshtein==0.26.1
